@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FAQ Analytics Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+    <a href="/dashboard" class="link">📊 Analytics Dashboard</a>
+
+
+    <h1>📊 FAQ Analytics Dashboard</h1>
+    <p>Overview of College FAQ Dataset</p>
+
+    <div class="answer">
+        <h3>Total FAQ Questions</h3>
+        <h2>{{ total }}</h2>
+    </div>
+
+    <div class="answer">
+        <h3>Category Distribution</h3>
+        <img src="{{ url_for('static', filename='category_chart.png') }}"
+             width="100%" alt="FAQ Category Chart">
+    </div>
+
+    <a href="/" class="link">Back to FAQ Assistant</a>
+
+</div>
+
+</body>
+</html>

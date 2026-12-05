@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College FAQ Assistant</title>
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🎓 College FAQ Assistant</h1>
+
+        <p>Welcome! Ask your college-related questions below.</p>
+
+        <form method="POST">
+
+            <input
+                type="text"
+                name="question"
+                placeholder="Enter your question here..."
+                value="{{ user_q }}"
+                required
+            >
+
+            <button type="submit">Ask Question</button>
+
+        </form>
+
+        {% if answer %}
+        <div class="answer">
+            <h3>Answer:</h3>
+            <p>{{ answer }}</p>
+        </div>
+        {% endif %}
+
+        <p class="footer">Powered by Natural Language Processing (NLP)</p>
+
+    </div>
+
+</body>
+</html>
